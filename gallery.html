@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Галерея — MMA Universe</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+<div class="bg-overlay"></div>
+
+<header>
+    <div class="header-container">
+        <div class="logo">
+            <i class="fas fa-fist-raised"></i>
+            <h1>MMA Universe</h1>
+        </div>
+        <nav>
+            <ul class="nav-menu">
+                <li><a href="index.html"><i class="fas fa-home"></i> Главная</a></li>
+                <li><a href="gallery.html" class="active"><i class="fas fa-camera"></i> Галерея</a></li>
+                <li><a href="contacts.html"><i class="fas fa-envelope"></i> Контакты</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+<main class="gallery-container">
+    <div class="controls-panel">
+        <div class="stats">
+            <span class="stat-item"><i class="fas fa-image"></i> Изображений: <span id="image-counter">0</span></span>
+            <span class="stat-item"><i class="fas fa-heart"></i> Всего лайков: <span id="total-likes">0</span></span>
+        </div>
+        <div class="view-controls">
+            <button id="grid-view" class="view-btn active"><i class="fas fa-th"></i> Сетка</button>
+            <button id="list-view" class="view-btn"><i class="fas fa-list"></i> Список</button>
+        </div>
+    </div>
+
+    <div class="filters">
+        <h3><i class="fas fa-filter"></i> Фильтры:</h3>
+        <div class="filter-buttons">
+            <button class="filter-btn active" data-filter="all">Все (20)</button>
+            <button class="filter-btn" data-filter="legend">Легенды MMA</button>
+            <button class="filter-btn" data-filter="champion">Действующие чемпионы</button>
+            <button class="filter-btn" data-filter="fight">Эпичные бои</button>
+            <button class="filter-btn" data-filter="training">Тренировки</button>
+            <button class="filter-btn" data-filter="woman">Женщины в MMA</button>
+        </div>
+    </div>
+
+    <div class="gallery-grid" id="image-gallery">
+
+        <!-- ===== ЛЕГЕНДЫ MMA (1-6) ===== -->
+        
+        <!-- 1. Хабиб Нурмагомедов -->
+        <article class="image-card" data-category="legend">
+            <div class="card-image">
+                <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'%3E%3Crect width='400' height='300' fill='%231a1a2e'/%3E%3Ccircle cx='200' cy='130' r='60' fill='%23e8b87a'/%3E%3Crect x='155' y='180' width='90' height='50' rx='10' fill='%232c3e50'/%3E%3Ctext x='200' y='260' text-anchor='middle' fill='%23ff5a5a' font-size='24' font-weight='bold'%3E🤼‍♂️ Khabib%3C/text%3E%3Ctext x='200' y='285' text-anchor='middle' fill='%23aaa' font-size='14'%3E29-0 | The Eagle%3C/text%3E%3C/svg%3E"
+                     alt="Хабиб Нурмагомедов" class="gallery-img" loading="lazy">
+            </div>
+            <div class="card-content">
+                <h3>👑 Хабиб Нурмагомедов</h3>
+                <p class="fighter-desc">Непобеждённый чемпион UFC, легенда дагестанского MMA. 29-0 — лучший рекорд в истории. Eagles MMA.</p>
+                <div class="card-footer">
+                    <button class="like-btn" data-id="1"><i class="far fa-heart"></i> <span class="like-count">0</span></button>
+                    <div class="image-tags"><span class="tag">🇷🇺 Россия</span><span class="tag">29-0</span><span class="tag">Eagles</span></div>
+                </div>
+            </div>
+        </article>
+
+        <!-- 2. Конор Макгрегор -->
+        <article class="image-card" data-category="legend">
+            <div class="card-image">
+                <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'%3E%3Crect width='400' height='300' fill='%231a3d1a'/%3E%3Ccircle cx='200' cy='130' r='60' fill='%23f0d8a8'/%3E%3Crect x='155' y='180' width='90' height='50' rx='10' fill='%23228B22'/%3E%3Ctext x='200' y='260' text-anchor='middle' fill='%23ffd700' font-size='24' font-weight='bold'%3E🥊 Conor%3C/text%3E%3Ctext x='200' y='285' text-anchor='middle' fill='%23aaa' font-size='14'%3E22-6 | The Notorious%3C/text%3E%3C/svg%3E"
+                     alt="Конор Макгрегор" class="gallery-img" loading="lazy">
+            </div>
+            <div class="card-content">
+                <h3>☘️ Конор Макгрегор</h3>
+                <p class="fighter-desc">Первый в истории чемпион двух дивизионов одновременно. Самый коммерчески успешный боец.</p>
+                <div class="card-footer">
+                    <button class="like-btn" data-id="2"><i class="far fa-heart"></i> <span class="like-count">0</span></button>
+                    <div class="image-tags"><span class="tag">🇮🇪 Ирландия</span><span class="tag">22-6</span><span class="tag">Mystic Mac</span></div>
+                </div>
+            </div>
+        </article>
+
+        <!-- 3. Джон Джонс -->
+        <article class="image-card" data-category="legend">
+            <div class="card-image">
+                <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'%3E%3Crect width='400' height='300' fill='%231a1a1a'/%3E%3Ccircle cx='200' cy='130' r='60' fill='%23d4a574'/%3E%3Crect x='155' y='180' width='90' height='50' rx='10' fill='%23333333'/%3E%3Ctext x='200' y='260' text-anchor='middle' fill='%23ffd700' font-size='24' font-weight='bold'%3E🛡️ Jones%3C/text%3E%3Ctext x='200' y='285' text-anchor='middle' fill='%23aaa' font-size='14'%3E27-1 | GOAT%3C/text%3E%3C/svg%3E"
+                     alt="Джон Джонс" class="gallery-img" loading="lazy">
+            </div>
+            <div class="card-content">
+                <h3>🛡️ Джон Джонс</h3>
+                <p class="fighter-desc">Величайший боец в истории MMA. Самый молодой чемпион UFC. 15 титульных боёв — рекорд.</p>
+                <div class="card-footer">
+                    <button class="like-btn" data-id="3"><i class="far fa-heart"></i> <span class="like-count">0</span></button>
+                    <div class="image-tags"><span class="tag">🇺🇸 США</span><span class="tag">27-1</span><span class="tag">GOAT</span></div>
+                </div>
+            </div>
+        </article>
+
+        <!-- 4. Андерсон Сильва -->
+        <article class="image-card" data-category="legend">
+            <div class="card-image">
+                <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'%3E%3Crect width='400' height='300' fill='%232a2a2a'/%3E%3Ccircle cx='200' cy='130' r='60' fill='%23c49a6c'/%3E%3Crect x='155' y='180' width='90' height='50' rx='10' fill='%234a4a4a'/%3E%3Ctext x='200' y='260' text-anchor='middle' fill='%23ff5a5a' font-size='24' font-weight='bold'%3E🕷️ Spider%3C/text%3E%3Ctext x='200' y='285' text-anchor='middle' fill='%23aaa' font-size='14'%3E34-11 | Legend%3C/text%3E%3C/svg%3E"
+                     alt="Андерсон Сильва" class="gallery-img" loading="lazy">
+            </div>
+            <div class="card-content">
+                <h3>🎭 Андерсон Сильва</h3>
+                <p class="fighter-desc">Магия в октагоне. Самый длинный чемпионский рейндж в истории — 2457 дней. Spider.</p>
+                <div class="card-footer">
+                    <button class="like-btn" data-id="4"><i class="far fa-heart"></i> <span class="like-count">0</span></button>
+                    <div class="image-tags"><span class="tag">🇧🇷 Бразилия</span><span class="tag">34-11</span><span class="tag">Spider</span></div>
+                </div>
+            </div>
+        </article>
+
+        <!-- 5. Жорж Сен-Пьер -->
+        <article class="image-card" data-category="legend">
+            <div class="card-image">
+                <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'%3E%3Crect width='400' height='300' fill='%23001a33'/%3E%3Ccircle cx='200' cy='130' r='60' fill='%23e0c8a0'/%3E%3Crect x='155' y='180' width='90' height='50' rx='10' fill='%23003366'/%3E%3Ctext x='200' y='260' text-anchor='middle' fill='%23ffd700' font-size='24' font-weight='bold'%3E🐉 GSP%3C/text%3E%3Ctext x='200' y='285' text-anchor='middle' fill='%23aaa' font-size='14'%3E26-2 | Rush%3C/text%3E%3C/svg%3E"
+                     alt="Жорж Сен-Пьер" class="gallery-img" loading="lazy">
+            </div>
+            <div class="card-content">
+                <h3>🐉 Жорж Сен-Пьер</h3>
+                <p class="fighter-desc">Вернулся после 4 лет простоя и снова стал чемпионом. Два дивизиона. RPG.</p>
+                <div class="card-footer">
+                    <button class="like-btn" data-id="5"><i class="far fa-heart"></i> <span class="like-count">0</span></button>
+                    <div class="image-tags"><span class="tag">🇨🇦 Канада</span><span class="tag">26-2</span><span class="tag">GSP</span></div>
+                </div>
+            </div>
+        </article>
+
+        <!-- 6. Чарльз Оливейра -->
+        <article class="image-card" data-category="legend">
+            <div class="card-image">
+                <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'%3E%3Crect width='400' height='300' fill='%23002d11'/%3E%3Ccircle cx='200' cy='130' r='60' fill='%23d4a574'/%3E%3Crect x='155' y='180' width='90' height='50' rx='10' fill='%23009c3b'/%3E%3Ctext x='200' y='260' text-anchor='middle' fill='%23ffd700' font-size='22' font-weight='bold'%3E🐍 Oliveira%3C/text%3E%3Ctext x='200' y='285' text-anchor='middle' fill='%23aaa' font-size='14'%3E34-9 | Do Bronx%3C/text%3E%3C/svg%3E"
+                     alt="Чарльз Оливейра" class="gallery-img" loading="lazy">
+            </div>
+            <div class="card-content">
+                <h3>🐍 Чарльз Оливейра</h3>
+                <p class="fighter-desc">Король сабмишенов в UFC. Рекорд по количеству побед болевыми и удушающими — 16.</p>
+                <div class="card-footer">
+                    <button class="like-btn" data-id="6"><i class="far fa-heart"></i> <span class="like-count">0</span></button>
+                    <div class="image-tags"><span class="tag">🇧🇷 Бразилия</span><span class="tag">34-9</span><span class="tag">Do Bronx</span></div>
+                </div>
+            </div>
+        </article>
+
+        <!-- ===== ДЕЙСТВУЮЩИЕ ЧЕМПИОНЫ (7-11) ===== -->
+
+        <!-- 7. Ислам Махачев -->
+        <article class="image-card" data-category="champion">
+            <div class="card-image">
+                <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'%3E%3Crect width='400' height='300' fill='%230d1b2a'/%3E%3Ccircle cx='200' cy='130' r='60' fill='%23e8b87a'/%3E%3Crect x='155' y='180' width='90' height='50' rx='10' fill='%231a2a3a'/%3E%3Ctext x='200' y='260' text-anchor='middle' fill='%23ffd700' font-size='24' font-weight='bold'%3E🇷🇺 Islam%3C/text%3E%3Ctext x='200' y='285' text-anchor='middle' fill='%23aaa' font-size='14'%3E25-1 | Champion%3C/text%3E%3C/svg%3E"
+                     alt="Ислам Махачев" class="gallery-img" loading="lazy">
+            </div>
+            <div class="card-content">
+                <h3>🇷🇺 Ислам Махачев</h3>
+                <p class="fighter-desc">Действующий чемпион UFC в лёгком весе. 12 побед подряд. Ученик Хабиба.</p>
+                <div class="card-footer">
+                    <button class="like-btn" data-id="7"><i class="far fa-heart"></i> <span class="like-count">0</span></button>
+                    <div class="image-tags"><span class="tag">🏆 Чемпион</span><span class="tag">25-1</span><span class="tag">Khabib 2.0</span></div>
+                </div>
+            </div>
+        </article>
+
+        <!-- 8. Исраэль Адесанья -->
+        <article class="image-card" data-category="champion">
+            <div class="card-image">
+                <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'%3E%3Crect width='400' height='300' fill='%231a1a2a'/%3E%3Ccircle cx='200' cy='130' r='60' fill='%23d4a574'/%3E%3Crect x='155' y='180' width='90' height='50' rx='10' fill='%233a3a4a'/%3E%3Ctext x='200' y='260' text-anchor='middle' fill='%23ff5a5a' font-size='22' font-weight='bold'%3E🎭 Stylebender%3C/text%3E%3Ctext x='200' y='285' text-anchor='middle' fill='%23aaa' font-size='14'%3E24-5 | Champion%3C/text%3E%3C/svg%3E"
+                     alt="Исраэль Адесанья" class="gallery-img" loading="lazy">
+            </div>
+            <div class="card-content">
+                <h3>🇳🇿 Исраэль Адесанья</h3>
+                <p class="fighter-desc">Действующий чемпион UFC в среднем весе. Яркий стиль и шоуменский характер.</p>
+                <div class="card-footer">
+                    <button class="like-btn" data-id="8"><i class="far fa-heart"></i> <span class="like-count">0</span></button>
+                    <div class="image-tags"><span class="tag">🏆 Чемпион</span><span class="tag">24-5</span><span class="tag">Stylebender</span></div>
+                </div>
+            </div>
+        </article>
+
+        <!-- 9. Шон О'Мэлли -->
+        <article class="image-card" data-category="champion">
+            <div class="card-image">
+                <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'%3E%3Crect width='400' height='300' fill='%232a2a2a'/%3E%3Ccircle cx='200' cy='130' r='60' fill='%23f0e0c0'/%3E%3Crect x='155' y='180' width='90' height='50' rx='10' fill='%234a4a4a'/%3E%3Ctext x='200' y='260' text-anchor='middle' fill='%23ffd700' font-size='24' font-weight='bold'%3E💈 Sugar%3C/text%3E%3Ctext x='200' y='285' text-anchor='middle' fill='%23aaa' font-size='14'%3E17-1 | Champion%3C/text%3E%3C/svg%3E"
+                     alt="Шон О'Мэлли" class="gallery-img" loading="lazy">
+            </div>
+            <div class="card-content">
+                <h3>🇺🇸 Шон О'Мэлли</h3>
+                <p class="fighter-desc">Действующий чемпион UFC в легчайшем весе. Зрелищные нокауты и яркий образ.</p>
+                <div class="card-footer">
+                    <button class="like-btn" data-id="9"><i class="far fa-heart"></i> <span class="like-count">0</span></button>
+                    <div class="image-tags"><span class="tag">🏆 Чемпион</span><span class="tag">17-1</span><span class="tag">Sugar</span></div>
+                </div>
+            </div>
+        </article>
+
+        <!-- 10. Александр Волкановски -->
+        <article class="image-card" data-category="champion">
+            <div class="card-image">
+                <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'%3E%3Crect width='400' height='300' fill='%23001f33'/%3E%3Ccircle cx='200' cy='130' r='60' fill='%23e8b87a'/%3E%3Crect x='155' y='180' width='90' height='50' rx='10' fill='%23003d5b'/%3E%3Ctext x='200' y='260' text-anchor='middle' fill='%23ffd700' font-size='22' font-weight='bold'%3E🦘 Volkanovski%3C/text%3E%3Ctext x='200' y='285' text-anchor='middle' fill='%23aaa' font-size='14'%3E26-3 | Champion%3C/text%3E%3C/svg%3E"
+                     alt="Александр Волкановски" class="gallery-img" loading="lazy">
+            </div>
+            <div class="card-content">
+                <h3>🇦🇺 Александр Волкановски</h3>
+                <p class="fighter-desc">Действующий чемпион UFC в полулёгком весе. Топ-3 P4P мира.</p>
+                <div class="card-footer">
+                    <button class="like-btn" data-id="10"><i class="far fa-heart"></i> <span class="like-count">0</span></button>
+                    <div class="image-tags"><span class="tag">🏆 Чемпион</span><span class="tag">26-3</span><span class="tag">The Great</span></div>
+                </div>
+            </div>
+        </article>
+
+        <!-- 11. Леон Эдвардс -->
+        <article class="image-card" data-category="champion">
+            <div class="card-image">
+                <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'%3E%3Crect width='400' height='300' fill='%230a2a1a'/%3E%3Ccircle cx='200' cy='130' r='60' fill='%23d4a574'/%3E%3Crect x='155' y='180' width='90' height='50' rx='10' fill='%231a3a2a'/%3E%3Ctext x='200' y='260' text-anchor='middle' fill='%23ffd700' font-size='24' font-weight='bold'%3E🇬🇧 Rocky%3C/text%3E%3Ctext x='200' y='285' text-anchor='middle' fill='%23aaa' font-size='14'%3E22-3 | Champion%3C/text%3E%3C/svg%3E"
+                     alt="Леон Эдвардс" class="gallery-img" loading="lazy">
+            </div>
+            <div class="card-content">
+                <h3>🇬🇧 Леон Эдвардс</h3>
+                <p class="fighter-desc">Действующий чемпион UFC в полусреднем весе. Нокаутировал Усмана.</p>
+                <div class="card-footer">
+                    <button class="like-btn" data-id="11"><i class="far fa-heart"></i> <span class="like-count">0</span></button>
+                    <div class="image-tags"><span class="tag">🏆 Чемпион</span><span class="tag">22-3</span><span class="tag">Rocky</span></div>
+                </div>
+            </div>
+        </article>
+
+        <!-- ===== ЭПИЧНЫЕ БОИ (12-15) ===== -->
+
+        <!-- 12. Хабиб vs Конор -->
+        <article class="image-card" data-category="fight">
+            <div class="card-image">
+                <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'%3E%3Crect width='400' height='300' fill='%233a0000'/%3E%3Ccircle cx='130' cy='140' r='45' fill='%23e8b87a'/%3E%3Ccircle cx='270' cy='140' r='45' fill='%23f0d8a8'/%3E%3Ctext x='130' y='200' text-anchor='middle' fill='%23ff5a5a' font-size='20'%3E🐺%3C/text%3E%3Ctext x='270' y='200' text-anchor='middle' fill='%23ffd700' font-size='20'%3E🥊%3C/text%3E%3Ctext x='200' y='260' text-anchor='middle' fill='%23ffd700' font-size='20' font-weight='bold'%3EKhabib vs Conor%3C/text%3E%3Ctext x='200' y='285' text-anchor='middle' fill='%23aaa' font-size='14'%3EUFC 229 | 2.4M PPV%3C/text%3E%3C/svg%3E"
+                     alt="Хабиб vs Конор" class="gallery-img" loading="lazy">
+            </div>
+            <div class="card-content">
+                <h3>🥊 Хабиб vs Конор</h3>
+                <p class="fighter-desc">Самый продаваемый бой в истории UFC. 2.4 млн PPV. Исход — удушающий в 4-м раунде.</p>
+                <div class="card-footer">
+                    <button class="like-btn" data-id="12"><i class="far fa-heart"></i> <span class="like-count">0</span></button>
+                    <div class="image-tags"><span class="tag">Бой года</span><span class="tag">2018</span><span class="tag">UFC 229</span></div>
+                </div>
+            </div>
+        </article>
+
+        <!-- 13. Масвидаль vs Аскрен -->
+        <article class="image-card" data-category="fight">
+            <div class="card-image">
+                <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'%3E%3Crect width='400' height='300' fill='%238B0000'/%3E%3Ctext x='200' y='140' text-anchor='middle' fill='%23ffd700' font-size='80'%3E💀%3C/text%3E%3Ctext x='200' y='230' text-anchor='middle' fill='%23ffffff' font-size='28' font-weight='bold'%3E5 СЕКУНД%3C/text%3E%3Ctext x='200' y='260' text-anchor='middle' fill='%23ffd700' font-size='18'%3EMasvidal vs Askren%3C/text%3E%3Ctext x='200' y='285' text-anchor='middle' fill='%23aaa' font-size='14'%3EСамый быстрый нокаут в истории%3C/text%3E%3C/svg%3E"
+                     alt="Масвидаль нокаут" class="gallery-img" loading="lazy">
+            </div>
+            <div class="card-content">
+                <h3>💀 Масвидаль vs Аскрен</h3>
+                <p class="fighter-desc">Самый быстрый нокаут в истории UFC — 5 секунд. Летающее колено.</p>
+                <div class="card-footer">
+                    <button class="like-btn" data-id="13"><i class="far fa-heart"></i> <span class="like-count">0</span></button>
+                    <div class="image-tags"><span class="tag">Нокаут</span><span class="tag">5 секунд</span><span class="tag">UFC 239</span></div>
+                </div>
+            </div>
+        </article>
+
+        <!-- 14. Макгрегор vs Алдо -->
+        <article class="image-card" data-category="fight">
+            <div class="card-image">
+                <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'%3E%3Crect width='400' height='300' fill='%230a1a3a'/%3E%3Ctext x='200' y='140' text-anchor='middle' fill='%23ffd700' font-size='70'%3E⚡%3C/text%3E%3Ctext x='200' y='230' text-anchor='middle' fill='%23ffffff' font-size='28' font-weight='bold'%3E13 СЕКУНД%3C/text%3E%3Ctext x='200' y='260' text-anchor='middle' fill='%23ffd700' font-size='18'%3EMcGregor vs Aldo%3C/text%3E%3Ctext x='200' y='285' text-anchor='middle' fill='%23aaa' font-size='14'%3EUFC 194%3C/text%3E%3C/svg%3E"
+                     alt="Макгрегор vs Алдо" class="gallery-img" loading="lazy">
+            </div>
+            <div class="card-content">
+                <h3>⚡ Макгрегор vs Алдо</h3>
+                <p class="fighter-desc">Самый быстрый нокаут в титульном бою — 13 секунд. История.</p>
+                <div class="card-footer">
+                    <button class="like-btn" data-id="14"><i class="far fa-heart"></i> <span class="like-count">0</span></button>
+                    <div class="image-tags"><span class="tag">UFC 194</span><span class="tag">13 сек</span><span class="tag">История</span></div>
+                </div>
+            </div>
+        </article>
+
+        <!-- 15. Джонс vs Кормье -->
+        <article class="image-card" data-category="fight">
+            <div class="card-image">
+                <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'%3E%3Crect width='400' height='300' fill='%23B8860B'/%3E%3Ccircle cx='130' cy='140' r='45' fill='%23d4a574'/%3E%3Ccircle cx='270' cy='140' r='45' fill='%23c49a6c'/%3E%3Ctext x='130' y='200' text-anchor='middle' fill='%23ffd700' font-size='20'%3E🛡️%3C/text%3E%3Ctext x='270' y='200' text-anchor='middle' fill='%23ffd700' font-size='20'%3E🥋%3C/text%3E%3Ctext x='200' y='260' text-anchor='middle' fill='%23ffffff' font-size='18' font-weight='bold'%3EJones vs Cormier 2%3C/text%3E%3Ctext x='200' y='285' text-anchor='middle' fill='%23aaa' font-size='14'%3EUFC 214%3C/text%3E%3C/svg%3E"
+                     alt="Джонс vs Кормье" class="gallery-img" loading="lazy">
+            </div>
+            <div class="card-content">
+                <h3>⚖️ Джонс vs Кормье 2</h3>
+                <p class="fighter-desc">Великое противостояние. Джонс вернул пояс нокаутом в 3-м раунде.</p>
+                <div class="card-footer">
+                    <button class="like-btn" data-id="15"><i class="far fa-heart"></i> <span class="like-count">0</span></button>
+                    <div class="image-tags"><span class="tag">Рематч</span><span class="tag">UFC 214</span><span class="tag">Легенды</span></div>
+                </div>
+            </div>
+        </article>
+
+        <!-- ===== ТРЕНИРОВКИ (16-17) ===== -->
+
+        <!-- 16. Тренировка Хабиба -->
+        <article class="image-card" data-category="training">
+            <div class="card-image">
+                <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'%3E%3Crect width='400' height='300' fill='%230a0a15'/%3E%3Ctext x='200' y='120' text-anchor='middle' fill='%23ffd700' font-size='60'%3E🤼‍♂️%3C/text%3E%3Ctext x='200' y='200' text-anchor='middle' fill='%23ffffff' font-size='24' font-weight='bold'%3EДагестанская школа%3C/text%3E%3Ctext x='200' y='230' text-anchor='middle' fill='%23aaa' font-size='16'%3EБорьба + Медведь%3C/text%3E%3Ctext x='200' y='260' text-anchor='middle' fill='%23ff5a5a' font-size='14'%3EEagles MMA%3C/text%3E%3C/svg%3E"
+                     alt="Тренировка Хабиба" class="gallery-img" loading="lazy">
+            </div>
+            <div class="card-content">
+                <h3>💪 Тренировка Хабиба</h3>
+                <p class="fighter-desc">Борьба с медведем в детстве, ежедневные спарринги и легендарная выносливость.</p>
+                <div class="card-footer">
+                    <button class="like-btn" data-id="16"><i class="far fa-heart"></i> <span class="like-count">0</span></button>
+                    <div class="image-tags"><span class="tag">Eagles MMA</span><span class="tag">Дагестан</span><span class="tag">Борьба</span></div>
+                </div>
+            </div>
+        </article>
+
+        <!-- 17. Спарринг в зале -->
+        <article class="image-card" data-category="training">
+            <div class="card-image">
+                <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'%3E%3Crect width='400' height='300' fill='%231a1a1a'/%3E%3Ctext x='200' y='120' text-anchor='middle' fill='%23ffd700' font-size='60'%3E🥊%3C/text%3E%3Ctext x='200' y='200' text-anchor='middle' fill='%23ffffff' font-size='24' font-weight='bold'%3EСпарринг%3C/text%3E%3Ctext x='200' y='230' text-anchor='middle' fill='%23aaa' font-size='16'%3EРабота в парах%3C/text%3E%3Ctext x='200' y='260' text-anchor='middle' fill='%23ff5a5a' font-size='14'%3EПодготовка к бою%3C/text%3E%3C/svg%3E"
+                     alt="Спарринг" class="gallery-img" loading="lazy">
+            </div>
+            <div class="card-content">
+                <h3>🥋 Спарринг в зале</h3>
+                <p class="fighter-desc">Бойцы оттачивают технику. Работа в стойке, борьба и функциональный тренинг.</p>
+                <div class="card-footer">
+                    <button class="like-btn" data-id="17"><i class="far fa-heart"></i> <span class="like-count">0</span></button>
+                    <div class="image-tags"><span class="tag">Спарринг</span><span class="tag">Подготовка</span><span class="tag">Зал</span></div>
+                </div>
+            </div>
+        </article>
+
+        <!-- ===== ЖЕНЩИНЫ В MMA (18-20) ===== -->
+
+        <!-- 18. Аманда Нуньес -->
+        <article class="image-card" data-category="woman">
+            <div class="card-image">
+                <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'%3E%3Crect width='400' height='300' fill='%233a0a2a'/%3E%3Ccircle cx='200' cy='130' r='60' fill='%23d4a574'/%3E%3Crect x='155' y='180' width='90' height='50' rx='10' fill='%236b1a4a'/%3E%3Ctext x='200' y='260' text-anchor='middle' fill='%23ffd700' font-size='22' font-weight='bold'%3E🦁 Nunes%3C/text%3E%3Ctext x='200' y='285' text-anchor='middle' fill='%23aaa' font-size='14'%3E23-5 | GOAT%3C/text%3E%3C/svg%3E"
+                     alt="Аманда Нуньес" class="gallery-img" loading="lazy">
+            </div>
+            <div class="card-content">
+                <h3>👑 Аманда Нуньес</h3>
+                <p class="fighter-desc">Величайшая женщина в истории MMA. Чемпионка двух весов. Победила Роузи, Холм, Шевченко.</p>
+                <div class="card-footer">
+                    <button class="like-btn" data-id="18"><i class="far fa-heart"></i> <span class="like-count">0</span></button>
+                    <div class="image-tags"><span class="tag">🇧🇷 Бразилия</span><span class="tag">23-5</span><span class="tag">Lioness</span></div>
+                </div>
+            </div>
+        </article>
+
+        <!-- 19. Валентина Шевченко -->
+        <article class="image-card" data-category="woman">
+            <div class="card-image">
+                <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'%3E%3Crect width='400' height='300' fill='%231a2a4a'/%3E%3Ccircle cx='200' cy='130' r='60' fill='%23e8c8a0'/%3E%3Crect x='155' y='180' width='90' height='50' rx='10' fill='%232a3a5a'/%3E%3Ctext x='200' y='260' text-anchor='middle' fill='%23ffd700' font-size='20' font-weight='bold'%3E🔫 Shevchenko%3C/text%3E%3Ctext x='200' y='285' text-anchor='middle' fill='%23aaa' font-size='14'%3E23-4 | Bullet%3C/text%3E%3C/svg%3E"
+                     alt="Валентина Шевченко" class="gallery-img" loading="lazy">
+            </div>
+            <div class="card-content">
+                <h3>🔫 Валентина Шевченко</h3>
+                <p class="fighter-desc">Доминирование в наилегчайшем весе. Мастер кикбоксинга и боевых искусств.</p>
+                <div class="card-footer">
+                    <button class="like-btn" data-id="19"><i class="far fa-heart"></i> <span class="like-count">0</span></button>
+                    <div class="image-tags"><span class="tag">🇰🇬 Кыргызстан</span><span class="tag">23-4</span><span class="tag">Bullet</span></div>
+                </div>
+            </div>
+        </article>
+
+        <!-- 20. Роуз Намаюнас -->
+        <article class="image-card" data-category="woman">
+            <div class="card-image">
+                <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'%3E%3Crect width='400' height='300' fill='%230a2a1a'/%3E%3Ccircle cx='200' cy='130' r='60' fill='%23f0d8b0'/%3E%3Crect x='155' y='180' width='90' height='50' rx='10' fill='%231a4a3a'/%3E%3Ctext x='200' y='260' text-anchor='middle' fill='%23ffd700' font-size='20' font-weight='bold'%3E🌹 Namajunas%3C/text%3E%3Ctext x='200' y='285' text-anchor='middle' fill='%23aaa' font-size='14'%3E11-6 | Thug Rose%3C/text%3E%3C/svg%3E"
+                     alt="Роуз Намаюнас" class="gallery-img" loading="lazy">
+            </div>
+            <div class="card-content">
+                <h3>🌹 Роуз Намаюнас</h3>
+                <p class="fighter-desc">Дважды свергла королеву Йоанну. Одна из лучших в истории женского MMA.</p>
+                <div class="card-footer">
+                    <button class="like-btn" data-id="20"><i class="far fa-heart"></i> <span class="like-count">0</span></button>
+                    <div class="image-tags"><span class="tag">🇺🇸 США</span><span class="tag">11-6</span><span class="tag">Thug Rose</span></div>
+                </div>
+            </div>
+        </article>
+
+    </div>
+
+    <aside class="gallery-info">
+        <h3><i class="fas fa-lightbulb"></i> Факт о MMA</h3>
+        <p>Самый быстрый нокаут в истории UFC — 5 секунд (Хорхе Масвидаль против Бена Аскрена). Самый длинный бой — 25 минут. В UFC представлены бойцы из более чем 50 стран мира.</p>
+    </aside>
+</main>
+
+<footer>
+    <p>© Никита Волков, 2026 | MMA Universe — 20 карточек галереи с изображениями</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

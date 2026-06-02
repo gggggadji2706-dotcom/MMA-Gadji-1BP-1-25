@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Контакты — MMA Universe</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+<div class="bg-overlay"></div>
+
+<header>
+    <div class="header-container">
+        <div class="logo">
+            <i class="fas fa-fist-raised"></i>
+            <h1>MMA Universe</h1>
+        </div>
+        <nav>
+            <ul class="nav-menu">
+                <li><a href="index.html"><i class="fas fa-home"></i> Главная</a></li>
+                <li><a href="gallery.html"><i class="fas fa-camera"></i> Галерея</a></li>
+                <li><a href="contacts.html" class="active"><i class="fas fa-envelope"></i> Контакты</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+<main class="contacts-container">
+    
+    <!-- Hero секция контактов -->
+    <div class="contacts-hero">
+        <h1><i class="fas fa-address-card"></i> Свяжитесь с нами</h1>
+        <p>Мы всегда рады помочь, ответить на вопросы и рассмотреть предложения о сотрудничестве</p>
+    </div>
+
+    <div class="contacts-grid">
+        
+        <!-- ЛЕВАЯ КОЛОНКА: Контактная информация + Карта -->
+        <div class="contacts-left">
+            
+            <!-- Карточка разработчика -->
+            <div class="info-card developer-card">
+                <div class="developer-avatar">
+                    <i class="fas fa-user-circle"></i>
+                </div>
+                <h2>Никита Волков</h2>
+                <p class="dev-title">Основатель и главный редактор MMA Universe</p>
+                <p class="dev-desc">Фанат смешанных единоборств с 2010 года. Эксперт по MMA, аналитик и журналист. Постоянный гость на турнирах UFC и ACA.</p>
+                <div class="dev-stats">
+                    <div class="dev-stat"><i class="fas fa-calendar"></i> 12 лет в MMA</div>
+                    <div class="dev-stat"><i class="fas fa-newspaper"></i> 500+ статей</div>
+                    <div class="dev-stat"><i class="fas fa-trophy"></i> 30+ турниров</div>
+                </div>
+            </div>
+
+            <!-- Контактная информация -->
+            <div class="info-card contact-info-card">
+                <h3><i class="fas fa-phone-alt"></i> Контактная информация</h3>
+                <ul class="contact-details">
+                    <li><i class="fas fa-phone"></i> <a href="tel:+74951234567">+7 (495) 123-45-67</a></li>
+                    <li><i class="fab fa-whatsapp"></i> <a href="#">+7 (999) 888-77-66 (WhatsApp)</a></li>
+                    <li><i class="fas fa-envelope"></i> <a href="mailto:info@mmauniverse.ru">info@mmauniverse.ru</a></li>
+                    <li><i class="fas fa-envelope"></i> <a href="mailto:sport@mmauniverse.ru">sport@mmauniverse.ru</a></li>
+                    <li><i class="fas fa-map-marker-alt"></i> Москва, ул. Спортивная, д. 15, БЦ "Октагон"</li>
+                    <li><i class="fas fa-subway"></i> Метро: Спортивная / Лужники (5 мин пешком)</li>
+                </ul>
+            </div>
+
+            <!-- График работы -->
+            <div class="info-card work-hours-card">
+                <h3><i class="fas fa-clock"></i> График работы</h3>
+                <div class="work-hours">
+                    <div class="work-day"><span>Понедельник - Пятница</span><span>10:00 - 20:00</span></div>
+                    <div class="work-day"><span>Суббота</span><span>12:00 - 18:00</span></div>
+                    <div class="work-day"><span>Воскресенье</span><span>Выходной</span></div>
+                </div>
+                <p class="work-note"><i class="fas fa-info-circle"></i> Редакция работает 24/7, но приём посетителей только по будням</p>
+            </div>
+
+            <!-- Социальные сети -->
+            <div class="info-card social-card">
+                <h3><i class="fas fa-share-alt"></i> Мы в соцсетях</h3>
+                <div class="social-grid-big">
+                    <a href="#" class="social-btn-large telegram"><i class="fab fa-telegram"></i> Telegram-канал</a>
+                    <a href="#" class="social-btn-large vk"><i class="fab fa-vk"></i> ВКонтакте</a>
+                    <a href="#" class="social-btn-large instagram"><i class="fab fa-instagram"></i> Instagram</a>
+                    <a href="#" class="social-btn-large youtube"><i class="fab fa-youtube"></i> YouTube</a>
+                    <a href="#" class="social-btn-large twitter"><i class="fab fa-twitter"></i> Twitter</a>
+                    <a href="#" class="social-btn-large discord"><i class="fab fa-discord"></i> Discord</a>
+                </div>
+                <div class="subscribers-count">
+                    <span><i class="fab fa-telegram"></i> 15K подписчиков</span>
+                    <span><i class="fab fa-vk"></i> 32K подписчиков</span>
+                    <span><i class="fab fa-youtube"></i> 48K подписчиков</span>
+                </div>
+            </div>
+
+            <!-- Карта -->
+            <div class="info-card map-card">
+                <h3><i class="fas fa-map"></i> Как нас найти</h3>
+                <div class="map-placeholder">
+                    <i class="fas fa-map-marker-alt map-icon"></i>
+                    <p>г. Москва, ул. Спортивная, 15</p>
+                    <div class="mini-map">
+                        <i class="fas fa-location-dot"></i> Метро "Спортивная" - 5 минут пешком
+                        <div class="map-buttons">
+                            <a href="#" class="map-btn"><i class="fab fa-google"></i> Google Карты</a>
+                            <a href="#" class="map-btn"><i class="fab fa-yandex"></i> Яндекс.Карты</a>
+                            <a href="#" class="map-btn"><i class="fas fa-car"></i> Построить маршрут</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ПРАВАЯ КОЛОНКА: Форма + FAQ + Отзывы -->
+        <div class="contacts-right">
+            
+            <!-- Форма обратной связи (улучшенная) -->
+            <div class="form-card main-form">
+                <h2><i class="fas fa-paper-plane"></i> Напишите нам</h2>
+                <p class="form-subtitle">Заполните форму, и мы ответим вам в течение 24 часов</p>
+                <form action="#" method="post" id="contactForm">
+                    <div class="form-row">
+                        <div class="form-group half">
+                            <input type="text" id="name" name="name" placeholder=" " required>
+                            <label for="name">Ваше имя *</label>
+                        </div>
+                        <div class="form-group half">
+                            <input type="tel" id="phone" name="phone" placeholder=" ">
+                            <label for="phone">Телефон</label>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group half">
+                            <input type="email" id="email" name="email" placeholder=" " required>
+                            <label for="email">Email *</label>
+                        </div>
+                        <div class="form-group half">
+                            <select id="subject" name="subject">
+                                <option value="general">Общий вопрос</option>
+                                <option value="cooperation">Сотрудничество</option>
+                                <option value="fight">Обсудить бой</option>
+                                <option value="news">Новость/Инсайд</option>
+                                <option value="advertising">Реклама</option>
+                                <option value="complaint">Жалоба</option>
+                            </select>
+                            <label for="subject">Тема сообщения</label>
+                        </div>
+                    </div>
+                    <div class="form-group full">
+                        <textarea id="message" name="message" rows="5" placeholder=" " required></textarea>
+                        <label for="message">Сообщение *</label>
+                    </div>
+                    <div class="checkbox-group">
+                        <input type="checkbox" id="consent" name="consent" required>
+                        <label for="consent">Я согласен на обработку персональных данных и принимаю <a href="#">политику конфиденциальности</a> *</label>
+                    </div>
+                    <div class="checkbox-group">
+                        <input type="checkbox" id="newsletter" name="newsletter">
+                        <label for="newsletter">Подписаться на новостную рассылку (новости MMA 2 раза в неделю)</label>
+                    </div>
+                    <button type="submit" class="submit-btn"><i class="fas fa-share"></i> Отправить сообщение</button>
+                </form>
+            </div>
+
+            <!-- Форма быстрого обратного звонка -->
+            <div class="quick-call-card">
+                <h3><i class="fas fa-phone-volume"></i> Нужен быстрый ответ?</h3>
+                <p>Оставьте номер, и мы перезвоним вам в течение 30 минут</p>
+                <div class="quick-call-form">
+                    <input type="tel" placeholder="+7 (___) ___-__-__">
+                    <button><i class="fas fa-phone"></i> Перезвоните мне</button>
+                </div>
+            </div>
+
+            <!-- Блок с часто задаваемыми вопросами (расширенный) -->
+            <div class="faq-block">
+                <h2><i class="fas fa-question-circle"></i> Часто задаваемые вопросы</h2>
+                <div class="faq-grid">
+                    <div class="faq-item">
+                        <h3><i class="fas fa-clock"></i> Как быстро вы отвечаете на вопросы?</h3>
+                        <p>Мы отвечаем на все сообщения в течение 24 часов в рабочие дни. По срочным вопросам звоните по телефону.</p>
+                    </div>
+                    <div class="faq-item">
+                        <h3><i class="fas fa-image"></i> Как часто обновляется галерея?</h3>
+                        <p>Новые фото и видео появляются каждую неделю после крупных турниров. Следите за обновлениями!</p>
+                    </div>
+                    <div class="faq-item">
+                        <h3><i class="fas fa-newspaper"></i> Могу ли я предложить новость?</h3>
+                        <p>Да, напишите нам через форму — мы рассмотрим и опубликуем с указанием вашего авторства.</p>
+                    </div>
+                    <div class="faq-item">
+                        <h3><i class="fas fa-ruble-sign"></i> Есть ли платные подписки?</h3>
+                        <p>Нет, сайт полностью бесплатный для всех фанатов MMA. Никаких скрытых платежей.</p>
+                    </div>
+                    <div class="faq-item">
+                        <h3><i class="fas fa-handshake"></i> Как предложить сотрудничество?</h3>
+                        <p>Выберите тему "Сотрудничество" в форме обратной связи. Наши менеджеры свяжутся с вами.</p>
+                    </div>
+                    <div class="faq-item">
+                        <h3><i class="fas fa-user-plus"></i> Можно ли стать автором сайта?</h3>
+                        <p>Да, мы ищем талантливых авторов. Пришлите свои материалы и мы обсудим условия.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Блок с отзывами -->
+            <div class="reviews-block">
+                <h2><i class="fas fa-star"></i> Что говорят наши читатели</h2>
+                <div class="reviews-grid">
+                    <div class="review-card">
+                        <div class="review-avatar"><i class="fas fa-user-circle"></i></div>
+                        <div class="review-content">
+                            <div class="review-name">Алексей С.</div>
+                            <div class="review-rating">★★★★★</div>
+                            <p>Лучший сайт о MMA! Новости появляются быстрее всех, аналитика на высшем уровне. Спасибо команде!</p>
+                            <div class="review-date">15 мая 2024</div>
+                        </div>
+                    </div>
+                    <div class="review-card">
+                        <div class="review-avatar"><i class="fas fa-user-circle"></i></div>
+                        <div class="review-content">
+                            <div class="review-name">Дмитрий К.</div>
+                            <div class="review-rating">★★★★★</div>
+                            <p>Отличная галерея с эксклюзивными фото. Очень удобный интерфейс и быстрый поиск информации.</p>
+                            <div class="review-date">3 мая 2024</div>
+                        </div>
+                    </div>
+                    <div class="review-card">
+                        <div class="review-avatar"><i class="fas fa-user-circle"></i></div>
+                        <div class="review-content">
+                            <div class="review-name">Михаил П.</div>
+                            <div class="review-rating">★★★★☆</div>
+                            <p>Регулярно читаю новости и аналитику. Единственное — хотелось бы больше видео-контента.</p>
+                            <div class="review-date">20 апреля 2024</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="review-add">
+                    <a href="#" class="add-review-btn"><i class="fas fa-pen"></i> Оставить отзыв</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</main>
+
+<!-- ===== ОГРОМНЫЙ ПОДВАЛ ===== -->
+<footer class="massive-footer">
+    <div class="footer-container">
+        <div class="sponsors">
+            <h3><i class="fas fa-handshake"></i> Наши спонсоры и партнёры</h3>
+            <div class="sponsors-grid">
+                <div class="sponsor-item"><i class="fab fa-monster"></i> Monster Energy</div>
+                <div class="sponsor-item"><i class="fas fa-beer"></i> Modelo</div>
+                <div class="sponsor-item"><i class="fas fa-tv"></i> ESPN</div>
+                <div class="sponsor-item"><i class="fab fa-nike"></i> Nike</div>
+                <div class="sponsor-item"><i class="fas fa-head-side-vr"></i> Venum</div>
+                <div class="sponsor-item"><i class="fas fa-car"></i> Toyota</div>
+                <div class="sponsor-item"><i class="fas fa-dumbbell"></i> Xyience</div>
+                <div class="sponsor-item"><i class="fas fa-wifi"></i> Crypto.com</div>
+            </div>
+        </div>
+
+        <div class="footer-grid">
+            <div class="footer-section">
+                <h3><i class="fas fa-info-circle"></i> О MMA Universe</h3>
+                <p>Крупнейший русскоязычный портал о смешанных единоборствах. Новости, статистика, аналитика, эксклюзивные интервью и всё о мире MMA.</p>
+            </div>
+            <div class="footer-section">
+                <h3><i class="fas fa-link"></i> Быстрые ссылки</h3>
+                <ul>
+                    <li><a href="index.html">Главная</a></li>
+                    <li><a href="gallery.html">Галерея</a></li>
+                    <li><a href="contacts.html">Контакты</a></li>
+                    <li><a href="#">Рейтинги UFC</a></li>
+                    <li><a href="#">Расписание боёв</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3><i class="fas fa-address-card"></i> Контакты</h3>
+                <ul class="contact-list">
+                    <li><i class="fas fa-envelope"></i> info@mmauniverse.ru</li>
+                    <li><i class="fas fa-phone"></i> +7 (495) 123-45-67</li>
+                    <li><i class="fas fa-map-marker-alt"></i> Москва, ул. Спортивная, 15</li>
+                </ul>
+            </div>
+            <div class="footer-section newsletter">
+                <h3><i class="fas fa-newspaper"></i> Подпишись на рассылку</h3>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Ваш email">
+                    <button type="submit"><i class="fas fa-paper-plane"></i></button>
+                </form>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2024-2026 MMA Universe. Все права защищены.</p>
+            <div class="footer-links-bottom">
+                <a href="#">Пользовательское соглашение</a>
+                <a href="#">Политика конфиденциальности</a>
+                <a href="#">Обратная связь</a>
+            </div>
+        </div>
+    </div>
+</footer>
+
+</body>
+</html>
